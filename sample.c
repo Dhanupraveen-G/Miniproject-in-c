@@ -1,6 +1,6 @@
 #include<stdio.h>
 
-int balance=5000;
+int balance=50000;
 
 void withdraw(){
     int amt;
@@ -8,7 +8,7 @@ void withdraw(){
     scanf("%d",&amt);
     if(amt<=balance){
         balance-=amt;
-        printf("The amount withdraw successfully\n");
+        printf("The amount withdraw successfully done\n");
         printf("Now the Balance amount is:%d",balance);
     }
     else{
